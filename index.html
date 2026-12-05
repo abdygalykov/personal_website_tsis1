@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal academic and software engineering portfolio of Dinmuhamed Abdygalykov, student at Kazakh-British Technical University (KBTU).">
+  <title>Dinmuhamed Abdygalykov — Personal Website | KBTU</title>
+  <link rel="stylesheet" href="css/styles.css?v=2026-12-03">
+  <script defer src="js/translations.js?v=2026-12-03"></script>
+  <script defer src="js/app.js?v=2026-12-03"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" data-i18n="brand.name">Dinmuhamed Abdygalykov</a>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Language selector" data-i18n-aria="a11y.langSwitcher">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false" aria-label="Қазақша" lang="kk">ҚАЗ</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false" aria-label="Русский" lang="ru">РУС</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="true" aria-label="English" lang="en">ENG</button>
+        </div>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Menu"
+          data-i18n-aria="a11y.menuToggle"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main menu" data-i18n-aria="a11y.primaryNav">
+        <ul class="nav-list">
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#courses" data-i18n="nav.courses">Subjects</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#activities" data-i18n="nav.activities">Activities</a></li>
+          <li><a href="#plans" data-i18n="nav.plans">Future Plans</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-avatar-wrap">
+          <img
+            src="assets/avatar-placeholder.svg"
+            alt="Stylized portrait illustration: Dinmuhamed Abdygalykov"
+            data-i18n-alt="hero.avatarAlt"
+            class="hero-avatar"
+            width="160"
+            height="160"
+          >
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Computer Science Student · KBTU</p>
+          <h1 data-i18n="hero.title">Hello, I'm Dinmuhamed Abdygalykov.</h1>
+          <p class="lead" data-i18n="hero.bio">
+            I study Computer Science at Kazakh-British Technical University (KBTU). I enjoy building clean, accessible web applications, solving algorithmic problems, and applying modern software engineering practices.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">View Projects</a>
+            <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Get in Touch</a>
+          </div>
+          <ul class="social-links" aria-label="Links to public profiles" data-i18n-aria="a11y.socialLinks">
+            <li><a href="https://github.com/abdygalykov" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/dimash-abdygalykov-9b718a385" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="mailto:abdygalykd@gmail.com" data-i18n="hero.emailLink">Email</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="education.title">Education</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-period" data-i18n="education.kbtu.period">2026 – Present</div>
+            <div class="timeline-body">
+              <h3 data-i18n="education.kbtu.school">Kazakh-British Technical University (KBTU)</h3>
+              <p class="item-subtitle" data-i18n="education.kbtu.degree">B.Sc. in Computer Science · Faculty of Computer Science and Software Engineering</p>
+              <p data-i18n="education.kbtu.desc">
+                Building foundations in mathematics, algorithms, data structures, and software engineering through coursework and practical projects.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-period" data-i18n="education.hs.period">2024</div>
+            <div class="timeline-body">
+              <h3 data-i18n="education.hs.school">Gymnasium №200</h3>
+              <p class="item-subtitle" data-i18n="education.hs.track">Secondary Education · Almaty</p>
+              <p data-i18n="education.hs.desc">
+                Completed secondary education with a strong focus on mathematics, computer science, and analytical problem-solving.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="courses.title">Completed Subjects &amp; Learning Portfolio</h2>
+        <p class="section-intro" data-i18n="courses.intro">
+          Selected core subjects completed at KBTU and key competencies gained (academic grades are intentionally omitted for privacy).
+        </p>
+        <div class="card-grid">
+          <article class="card">
+            <h3 data-i18n="courses.item1.title">Calculus</h3>
+            <p data-i18n="courses.item1.desc">
+              Limits, derivatives, integrals, multivariable calculus, and mathematical modeling for engineering problems.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="courses.item2.title">Linear Algebra</h3>
+            <p data-i18n="courses.item2.desc">
+              Vector spaces, matrices, determinants, eigenvalues, and linear transformations used in computing and data analysis.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="courses.item3.title">Data Structures &amp; Algorithms (DSA)</h3>
+            <p data-i18n="courses.item3.desc">
+              Asymptotic complexity analysis, arrays, trees, graphs, sorting, and dynamic programming for efficient software.
+            </p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="courses.item4.title">Sociology</h3>
+            <p data-i18n="courses.item4.desc">
+              Social research methods, critical thinking, and understanding how technology interacts with institutions and society.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="projects.title">Projects &amp; Evidence of Skills</h2>
+        <div class="card-grid">
+          <article class="card project-card">
+            <div class="card-meta" data-i18n="projects.p1.tag">Web · Multilingual · 2026</div>
+            <h3 data-i18n="projects.p1.title">Trilingual Personal Engineering Portfolio</h3>
+            <p data-i18n="projects.p1.desc">
+              Responsive Kazakh/Russian/English website built with semantic HTML5, modular CSS, accessible DOM state management, and automated i18n verification.
+            </p>
+            <div class="card-links">
+              <a href="https://github.com/[YOUR_GITHUB_USERNAME]/[YOUR_REPO_NAME]" target="_blank" rel="noopener noreferrer" data-i18n="projects.sourceLink">Source Code</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-meta" data-i18n="projects.p2.tag">Python · Machine Learning · 2025 or Python · Data Analysis · 2026</div>
+            <h3 data-i18n="projects.p2.title">Myocardial-Infarction-Risk-Scoring</h3>
+            <p data-i18n="projects.p2.desc">Built a risk-scoring tool in [Language/Library] that evaluates clinical indicators to estimate myocardial infarction risk categories, practicing data preprocessing and predictive modeling.</p>
+            <div class="card-links">
+              <a href="https://github.com/[YOUR_GITHUB_USERNAME]/Myocardial-Infarction-Risk-Scoring" target="_blank" rel="noopener noreferrer" data-i18n="projects.sourceLink">Source Code</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="card-meta" data-i18n="projects.p3.tag">Java · OOP · 2025 or Python · Algorithms · 2026 or HTML · CSS · JS · 2026</div>
+            <h3 data-i18n="projects.p3.title">Smart-Property-Matcher</h3>
+            <p data-i18n="projects.p3.desc">Developed an application in [Language/Framework] that matches user housing criteria against property listings using structured filtering and scoring logic.</p>
+            <div class="card-links">
+              <a href="https://github.com/[YOUR_GITHUB_USERNAME]/Smart-Property-Matcher" target="_blank" rel="noopener noreferrer" data-i18n="projects.sourceLink">Source Code</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="section section-alt">
+      <div class="container two-col">
+        <div>
+          <h2 class="section-title" data-i18n="activities.achTitle">Achievements &amp; Extracurriculars</h2>
+          <ul class="clean-list">
+            <li data-i18n="activities.ach1">Ran 10km for sub 40min</li>
+            <li data-i18n="activities.ach2">Learned english by myself without any courses</li>
+            <li data-i18n="activities.ach3">Candidate Master of Sport in swimming</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="section-title" data-i18n="activities.hobTitle">Hobbies &amp; Personal Interests</h2>
+          <ul class="clean-list">
+            <li data-i18n="activities.hob1">Swimming and endurance running</li>
+            <li data-i18n="activities.hob2">Strength training at the gym</li>
+            <li data-i18n="activities.hob3">Regular stretching and mobility practice</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="plans" class="section">
+      <div class="container narrow">
+        <h2 class="section-title" data-i18n="plans.title">Future Study &amp; Career Plans</h2>
+        <p data-i18n="plans.p1">
+          In the near term, I aim to deepen my foundations in algorithms, software engineering, and backend development while preparing to enter the software industry.
+        </p>
+        <p data-i18n="plans.p2">
+          After completing my studies at KBTU, my primary goal is to work as a software engineer contributing to practical, reliable software products and gaining hands-on production experience.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div>
+          <h2 class="section-title" data-i18n="contact.title">Contact &amp; Privacy</h2>
+          <p data-i18n="contact.intro">
+            You can reach me using the message composer below or via my public professional profiles.
+          </p>
+          <ul class="contact-methods">
+            <li>
+              <strong data-i18n="contact.emailLabel">Email:</strong>
+              <a href="mailto:abdygalykd@gmail.com">abdygalykd@gmail.com</a>
+            </li>
+            <li>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/abdygalykov" target="_blank" rel="noopener noreferrer">github.com/abdygalykov</a>
+            </li>
+            <li>
+              <strong>LinkedIn:</strong>
+              <a href="https://www.linkedin.com/in/dimash-abdygalykov-9b718a385/" target="_blank" rel="noopener noreferrer">linkedin.com/in/dimash-abdygalykov-9b718a385/</a>
+            </li>
+          </ul>
+
+          <div class="privacy-box">
+            <h3 data-i18n="privacy.title">Privacy Policy</h3>
+            <p data-i18n="privacy.body">
+              To protect personal privacy, this website omits private identifiers, home address, phone number, academic grades, and official documents. This site uses zero tracking cookies; only your selected language is stored locally in your browser, while InfinityFree hosting applies a standard technical anti-bot protection cookie (?i=).
+            </p>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <h3 data-i18n="contact.formTitle">Send a Message</h3>
+
+          <div class="form-field">
+            <label for="sender-name" data-i18n="contact.nameLabel">Your Name</label>
+            <input
+              type="text"
+              id="sender-name"
+              name="name"
+              autocomplete="name"
+              maxlength="100"
+              required
+              placeholder="Enter your name"
+              data-i18n-placeholder="contact.namePlaceholder"
+            >
+            <span class="field-error" id="error-name" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-email" data-i18n="contact.senderEmailLabel">Your Email</label>
+            <input
+              type="email"
+              id="sender-email"
+              name="email"
+              autocomplete="email"
+              required
+              placeholder="name@example.com"
+              data-i18n-placeholder="contact.emailPlaceholder"
+            >
+            <span class="field-error" id="error-email" aria-live="polite"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-message" data-i18n="contact.messageLabel">Message</label>
+            <textarea
+              id="sender-message"
+              name="message"
+              rows="4"
+              maxlength="1500"
+              required
+              placeholder="Write a short message..."
+              data-i18n-placeholder="contact.messagePlaceholder"
+            ></textarea>
+            <span class="field-error" id="error-message" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" data-i18n="contact.submit">Prepare Email</button>
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© 2026 Dinmuhamed Abdygalykov · KBTU Software Engineering TSIS #01 · MIT License</p>
+      <a href="#home" class="back-top" data-i18n="footer.backTop">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

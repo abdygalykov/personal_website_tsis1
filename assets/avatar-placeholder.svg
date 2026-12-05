@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="avatarTitle">
+  <title id="avatarTitle">Minimalist geometric student portrait avatar</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#134e4a" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#bgGrad)" />
+  <circle cx="120" cy="92" r="40" fill="#f0fdfa" />
+  <path d="M52 204c8-38 34-58 68-58s60 20 68 58" fill="#f0fdfa" />
+</svg>
