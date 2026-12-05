@@ -1,0 +1,25 @@
+flowchart TB
+    subgraph Client["Visitor Browser (Desktop & Mobile)"]
+        HTML["index.html\n(Semantic Sections & Landmarks)"]
+        CSS["css/styles.css\n(Responsive Grid & Accessibility Styles)"]
+        APP["js/app.js\n(Lang Switcher, Mobile Menu, Form Validator)"]
+        DICT["js/translations.js\n(Separated Content: kk / ru / en)"]
+        LS[("localStorage\n(site_lang key only)")]
+    end
+
+    subgraph Hosting["InfinityFree Static Hosting (htdocs/)"]
+        HTTPS["HTTPS Subdomain\nhttps://student.freedev.app"]
+    end
+
+    subgraph DevQA["Repository & QA Tooling"]
+        TEST["tests/verify_site.py\n(UTF-8, i18n Parity, Alt, Placeholder Checks)"]
+        DOCS["docs/ & AGENTS.md\n(Mermaid UML, Report, AI Evidence)"]
+    end
+
+    HTTPS -->|Serves static files over TLS| HTML
+    HTML --> CSS
+    HTML --> APP
+    APP -->|Reads strings| DICT
+    APP <-->|Persists preference| LS
+    TEST -.->|Audits| HTML
+    TEST -.->|Audits| DICT

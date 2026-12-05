@@ -1,0 +1,22 @@
+sequenceDiagram
+    autonumber
+    actor Visitor
+    participant UI as DOM / index.html
+    participant App as app.js Controller
+    participant I18N as translations.js (kk/ru/en)
+    participant Storage as Browser localStorage
+
+    Visitor->>UI: Opens site or clicks language button (ҚАЗ / РУС / ENG)
+    App->>I18N: Fetch dictionary for selected lang
+    I18N-->>App: Return localized strings & metadata
+    App->>UI: Update textContent, placeholders, alt, lang attr, title
+    App->>Storage: Save site_lang preference (try/catch fallback)
+    UI-->>Visitor: Page rendered in chosen language without losing scroll position
+
+    Visitor->>UI: Submits contact form (Name, Email, Message)
+    App->>App: Validate inputs (name >= 2, email regex, msg >= 10)
+    alt Invalid Input
+        App-->>UI: Render localized error messages in active language
+    else Valid Input
+        App-->>UI: Display localized success status & open mailto draft
+    end

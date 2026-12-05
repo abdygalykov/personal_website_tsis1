@@ -1,0 +1,8 @@
+Public HTTPS URL: https://dinmuhamed-kbtu.freedev.app/
+Repository URL: https://github.com/abdygalykov/personal_website_tsis1
+Final Commit Identifier: [PASTE_GIT_COMMIT_HASH_AND_TAG_v1.0.0]
+Launch Date: 2026-12-03
+Authentication / Test Credentials: Not applicable (public static portfolio; authentication omitted per scope exclusions)
+Known Hosting / System Limitations:
+1. Static hosting on InfinityFree does not support a Node.js runtime or server-side form mail relay; the contact form performs client-side validation and opens a mailto: draft safely.
+2. InfinityFree free subdomains use an automated browser JavaScript security cookie challenge (aes.js), which blocks automated curl/headless scrapers without JS cookie execution, though normal desktop and mobile browsers load the HTTPS site properly.
